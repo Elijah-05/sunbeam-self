@@ -93,7 +93,7 @@ function page() {
       title: "Behavioral Assistant/Interventionist (BAI)",
       salary: "Minimum USD $20.00/Per Hr. Maximum USD $25.00/Per Hr.",
       description:
-        "Join the compassionate team at SunBeam ABA and make a direct impact in the lives of children and adolescents with Autism Spectrum Disorder.",
+        "Join the compassionate team at Sunbeam ABA and make a direct impact in the lives of children and adolescents with Autism Spectrum Disorder.",
       details: `As a Behavioral Assistant/Interventionist (BAI), you’ll provide 1:1 support to clients diagnosed with Autism under the supervision of a BCBA. Your role involves implementing individualized treatment plans, supporting skill development, and promoting positive behaviors in the home, school, or clinic setting.
     
     Key Responsibilities:
@@ -127,15 +127,15 @@ function page() {
   ];
 
   const clinical = [
-    {
-      id: "bcba",
-      title: "Board Certified Behavior Analyst (BCBA)",
-      desc:
-        "Are you a passionate BCBA® looking to make a meaningful difference...",
-      details: `Qualifications: \n- Current Board Certified Behavior Analyst (BCBA®) certification\n- Minimum 2 years of experience working with individuals with autism\n- Experience conducting assessments, overseeing treatment plans, and leading teams\n- Reliable transportation, valid driver's license\n- Ability to handle challenging behaviors and a full range of physical movement as required\n\nJob description:\n- Provide oversight and supervision for your team and clients\n- Mentor and support behavior technicians (BTs)\n- Write reports and conduct clinical reviews with funding sources\n- Attend monthly regional meetings for ongoing training and supervision\n- Conduct regular parent/caregiver trainings for family members\n- Ensure program directives from senior clinical team are implemented accurately and timely\n- Deliver individualized, person-centered care rooted in the principles of assent-based treatment`,
-      link: "https://docs.google.com/forms/d/e/1FAIpQLSeOrjdklsdHg9FggIxrq-B6zVKTzPFJx2fIvA6qcJEHgbBniQ/viewform?usp=dialog",
-      tags: ["Experienced", "Full Time", "On site"],
-    },
+    // {
+    //   id: "bcba",
+    //   title: "Board Certified Behavior Analyst (BCBA)",
+    //   desc:
+    //     "Are you a passionate BCBA® looking to make a meaningful difference...",
+    //   details: `Qualifications: \n- Current Board Certified Behavior Analyst (BCBA®) certification\n- Minimum 2 years of experience working with individuals with autism\n- Experience conducting assessments, overseeing treatment plans, and leading teams\n- Reliable transportation, valid driver's license\n- Ability to handle challenging behaviors and a full range of physical movement as required\n\nJob description:\n- Provide oversight and supervision for your team and clients\n- Mentor and support behavior technicians (BTs)\n- Write reports and conduct clinical reviews with funding sources\n- Attend monthly regional meetings for ongoing training and supervision\n- Conduct regular parent/caregiver trainings for family members\n- Ensure program directives from senior clinical team are implemented accurately and timely\n- Deliver individualized, person-centered care rooted in the principles of assent-based treatment`,
+    //   link: "https://docs.google.com/forms/d/e/1FAIpQLSeOrjdklsdHg9FggIxrq-B6zVKTzPFJx2fIvA6qcJEHgbBniQ/viewform?usp=dialog",
+    //   tags: ["Experienced", "Full Time", "On site"],
+    // },
     {
       id: "rbt",
       title: "Registered Behavior Technician (RBT)",

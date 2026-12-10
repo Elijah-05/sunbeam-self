@@ -5,7 +5,6 @@ import "../globals.css";
 import { Navbar, MobileNavbar } from "@/components/ui/navbar";
 import { Footer } from "@/components/ui/footer";
 import Footerr from "../shared/footer/footer";
-import { Open_Sans } from "next/font/google";
 import { MantineProvider } from "@mantine/core";
 import "@mantine/core/styles.css";
 import Script from "next/script";
@@ -17,11 +16,6 @@ const concert_one = Concert_One({
   variable: "--font-merriweather",
 });
 
-const openSans = Open_Sans({
-  subsets: ["latin"],
-  variable: "--font-open-sans",
-});
-
 export const metadata: Metadata = {
   icons: {
     icon: "/asset/sunbeamlogo.png",
@@ -31,7 +25,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Sunbeam ABA Center",
     description:
-      "Compassionate ABA therapy in Portland, Oregon. SunBeam ABA Therapy empowers children with autism to learn, grow, and thrive through personalized care and family-centered support.",
+      "Compassionate ABA therapy in Portland, Oregon. Sunbeam ABA Therapy empowers children with autism to learn, grow, and thrive through personalized care and family-centered support.",
     url: "https://surgecrops.com",
     siteName: "Sunbeam ABA Center",
     images: [
@@ -39,7 +33,7 @@ export const metadata: Metadata = {
         url: "/asset/sunbeam-thumbnail.png", // Replace this with your image name
         width: 1200,
         height: 630,
-        alt: "Sunbeam - Compassionate ABA therapy in Portland, Oregon. SunBeam ABA Therapy empowers children with autism to learn, grow, and thrive through personalized care and family-centered support.", // Optional alt text
+        alt: "Sunbeam - Compassionate ABA therapy in Portland, Oregon. Sunbeam ABA Therapy empowers children with autism to learn, grow, and thrive through personalized care and family-centered support.", // Optional alt text
       },
     ],
     locale: "en_US",
@@ -66,8 +60,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
-  
+    <>
+
         <meta
           property="og:image"
           content="https://res.cloudinary.com/dk4gxgooc/image/upload/v1744266606/sb11_h21hmb.png"
@@ -77,7 +71,7 @@ export default function RootLayout({
         <meta property="og:image:height" content="630" />
         <meta
           property="og:image:alt"
-          content="Sunbeam- Compassionate ABA therapy in Portland, Oregon. SunBeam ABA Therapy empowers children with autism to learn, grow, and thrive through personalized care and family-centered support."
+          content="Sunbeam- Compassionate ABA therapy in Portland, Oregon. Sunbeam ABA Therapy empowers children with autism to learn, grow, and thrive through personalized care and family-centered support."
         />
         <meta
           property="og:image:url"
@@ -92,7 +86,7 @@ export default function RootLayout({
         <meta property="og:image:height" content="630" />
         <meta
           property="og:image:alt"
-          content="Sunbeam- Compassionate ABA therapy in Portland, Oregon. SunBeam ABA Therapy empowers children with autism to learn, grow, and thrive through personalized care and family-centered support."
+          content="Sunbeam- Compassionate ABA therapy in Portland, Oregon. Sunbeam ABA Therapy empowers children with autism to learn, grow, and thrive through personalized care and family-centered support."
         />
         <meta
           property="og:image:url"
@@ -121,9 +115,6 @@ export default function RootLayout({
 </Script>
 
    
-      <body
-        className={`${openSans.variable} font-openSans antialiased bg-white  min-h-screen flex flex-col overflow-x-hidden`}
-      >
 
         <Script
           src="https://www.googletagmanager.com/gtag/js?id=G-RC06JS7XMR"
@@ -156,7 +147,6 @@ export default function RootLayout({
           {children}
           <Footerr />
         </MantineProvider>
-      </body>
-    </html>
+    </>
   );
 }

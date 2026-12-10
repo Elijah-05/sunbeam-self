@@ -159,7 +159,7 @@ export default function ProductSection() {
             <div
               className={`${merriweather.variable} font-merriweather flex flex-col lg:gap-2 text-[30px] lg:text-[42px] text-[#312f30] font-semibold leading-none`}
             >
-              Occupational Therapy
+              Occupational Therapy (Coming Soon)
             </div>
             <div className="text-[16px] lg:text-[20px] text-[#545454]">
               The primary goal of Occupational Therapy for ASD is to promote the
@@ -169,9 +169,9 @@ export default function ProductSection() {
               of concern and design personalized treatment plans tailored to
               meet their unique needs and abilities.
             </div>
-            <Link href="/contact">
+            {/* <Link href="/contact">
           <Button>Contact Us</Button>
-        </Link>
+        </Link> */}
           </div>
         </section>
         <section

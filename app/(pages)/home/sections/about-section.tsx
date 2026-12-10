@@ -33,7 +33,7 @@ export default function AboutSection() {
           About Us
         </div>
         <p className="text-[20px] tracking-tight text-[#545454]">
-          SunBeam ABA Therapy is dedicated to helping children with autism grow,
+          Sunbeam ABA Therapy is dedicated to helping children with autism grow,
           learn, and thrive through personalized ABA therapy. We tailor our
           approach to each child’s unique strengths and challenges, working
           closely with families and educators to create meaningful progress.

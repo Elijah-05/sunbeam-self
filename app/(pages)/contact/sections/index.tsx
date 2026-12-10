@@ -103,7 +103,7 @@ export default function ContactSection() {
             className="text-[18px] lg:text-[20px] text-[#545454]"
           >
             We’re here to support you every step of the way! Whether you have
-            questions about our services or want to learn how SunBeam ABA
+            questions about our services or want to learn how Sunbeam ABA
             Therapy can help your child, we’d love to hear from you. Reach out
             today, and let’s start this journey together!
           </motion.p>

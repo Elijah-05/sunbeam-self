@@ -66,7 +66,7 @@ export default function HeroSection() {
           transition={{ duration: 0.6, delay: 0.4 }}
           className="text-[18px] lg:text-[20px]"
         >
-          At SunBeam ABA Therapy, we help children grow, learn, and thrive with
+          At Sunbeam ABA Therapy, we help children grow, learn, and thrive with
           compassionate, personalized care. Together, we light the path to a
           brighter future, one step, one smile at a time.
         </motion.p>

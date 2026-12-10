@@ -100,7 +100,7 @@ export default function AboutImageCarousel() {
       <div
         className={`${merriweather.variable} font-merriweather flex flex-col lg:gap-2 text-[30px] lg:text-[42px] font-semibold leading-none text-center text-[#312f30]`}
       >
-        A Glimpse Inside SunBeam
+        A Glimpse Inside Sunbeam
       </div>
       <div className="w-full flex justify-center items-center">
         <Carousel

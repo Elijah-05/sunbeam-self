@@ -21,7 +21,7 @@ const faqs = [
   {
     question: "Who do you provide services for?",
     answer:
-      "SunBeam ABA Therapy primarily serves children with autism spectrum disorder (ASD), but our services may also benefit individuals with other developmental or behavioral challenges.",
+      "Sunbeam ABA Therapy primarily serves children with autism spectrum disorder (ASD), but our services may also benefit individuals with other developmental or behavioral challenges.",
   },
   {
     question: "What ages do you work with?",
@@ -39,7 +39,7 @@ const faqs = [
       "Yes! We work with a variety of insurance providers to help families access ABA therapy. Contact us to verify your coverage and discuss your options.",
   },
   {
-    question: "How do I get started with SunBeam?",
+    question: "How do I get started with Sunbeam?",
     answer:
       "The first step is to reach out to us for an initial consultation. We will discuss your child’s needs, answer your questions, and guide you through the intake and assessment process.",
   },

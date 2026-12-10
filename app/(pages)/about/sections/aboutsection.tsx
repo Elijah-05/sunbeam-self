@@ -93,7 +93,7 @@ export default function AboutSection() {
         <div className="text-[#545454]">
           <div>
             <p className="text-[18px] lg:text-[20px] tracking-tight">
-              At SunBeam ABA Therapy, our journey began in 2024 in the heart of
+              At Sunbeam ABA Therapy, our journey began in 2024 in the heart of
               Portland, Oregon, with a simple yet powerful belief: every child
               deserves the opportunity to shine. We saw a need for
               compassionate, individualized care for children with autism, and
@@ -101,14 +101,14 @@ export default function AboutSection() {
               thrive.
               <br />
               <br />
-              SunBeam was founded with the mission of providing high-quality
+              Sunbeam was founded with the mission of providing high-quality
               Applied Behavior Analysis (ABA) therapy that empowers children and
               supports families. We understand that no two children are the
               same, and our approach reflects that—we tailor our programs to fit
               each child’s unique strengths, challenges, and goals.
               <br />
               <br />
-              More than just a therapy center, SunBeam is a community. We
+              More than just a therapy center, Sunbeam is a community. We
               believe in working hand-in-hand with parents, caregivers, and
               educators to build a strong foundation for lifelong success. Our
               dedicated team of professionals is passionate about making
@@ -116,7 +116,7 @@ export default function AboutSection() {
               that every child in our care feels valued and capable.
               <br />
               <br />
-              At SunBeam, we see the potential in every child. Our goal is to
+              At Sunbeam, we see the potential in every child. Our goal is to
               nurture that potential, providing the support and guidance they
               need to shine their brightest.
             </p>

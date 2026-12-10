@@ -45,7 +45,7 @@ function page() {
           className="text-[18px] lg:text-[20px] text-[#545454]"
         >
           We’re honored to support your child’s journey. Please fill out the
-          form below to request service at SunBeam ABA Center. A member of our
+          form below to request service at Sunbeam ABA Center. A member of our
           intake team will contact you within 1-2 business days.
         </motion.p>
         <motion.div
