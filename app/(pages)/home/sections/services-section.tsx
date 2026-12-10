@@ -43,7 +43,7 @@ const services = [
   },
   {
     id: "occupational",
-    title: "Occupational Therapy",
+    title: "Occupational Therapy (Coming Soon)",
     image: occupationaltherapy,
     href: "/services/#occupational",
     color: "#97EAFD",
