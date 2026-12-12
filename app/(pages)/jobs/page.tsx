@@ -1,8 +1,8 @@
 "use client";
 import { Button } from "@/components/ui/button";
 import { motion } from "framer-motion";
-import heroImage from "@/public/asset/jobsimage.jpg";
-import jobImage from "@/public/asset/jobsimage2.jpg";
+import heroImage from "@/public/asset/jobs-hero.webp";
+import jobImage from "@/public/asset/jobs-team.webp";
 import zigzag from "@/public/asset/zigzag.svg";
 import Link from "next/link";
 import Image from "next/image";

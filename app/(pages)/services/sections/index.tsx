@@ -1,13 +1,13 @@
 "use client";
 import Image from "next/image";
-import oneonone from "@/public/asset/oneonone.jpg";
-import speechtherapy from "@/public/asset/speechtherapy.jpg";
-import occupationaltherapy from "@/public/asset/occupationaltherapy.png";
-import familytraining from "@/public/asset/familytraining.png";
-import grouptherapy from "@/public/asset/speechtherapy.jpg";
+import oneonone from "@/public/asset/service-one-on-one.webp";
+import speechtherapy from "@/public/asset/service-speech.webp";
+import occupationaltherapy from "@/public/asset/service-occupational.webp";
+import familytraining from "@/public/asset/service-family.webp";
+import grouptherapy from "@/public/asset/service-group.webp";
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
-import heroImage from "@/public/asset/shapesnew.webp";
+import heroImage from "@/public/asset/services-hero-shapes.webp";
 import { Fredoka } from "next/font/google";
 import { motion } from "framer-motion";
 import Requestsection from "../../home/sections/requestsection";
@@ -137,7 +137,7 @@ export default function ProductSection() {
           <div className="h-full w-2/6 ">
             {" "}
             <Image
-              src={occupationaltherapy}
+              src={familytraining}
               alt="Gallery Image"
               className="w-full h-full object-cover"
             />
@@ -150,7 +150,7 @@ export default function ProductSection() {
           <div className="h-full w-2/6 ">
             {" "}
             <Image
-              src={grouptherapy}
+              src={occupationaltherapy}
               alt="Gallery Image"
               className="w-full h-full object-cover"
             />
@@ -200,7 +200,7 @@ export default function ProductSection() {
           <div className="h-full w-2/6 ">
             {" "}
             <Image
-              src={familytraining}
+              src={grouptherapy}
               alt="Gallery Image"
               className="w-full h-full object-cover"
             />

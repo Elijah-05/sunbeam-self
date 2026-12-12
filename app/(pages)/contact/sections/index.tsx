@@ -1,9 +1,9 @@
 "use client";
 import { Button } from "@/components/ui/button";
-import heroImage from "@/public/asset/abouthero.svg";
+import heroImage from "@/public/asset/hero-contact.webp";
 import Image from "next/image";
 import { useState } from "react";
-import image from "@/public/asset/IMG_9376.png";
+import image from "@/public/asset/contact-home-bg.webp";
 import { FiMapPin } from "react-icons/fi";
 import { BsTelephone } from "react-icons/bs";
 import { IoMailOpenOutline } from "react-icons/io5";
