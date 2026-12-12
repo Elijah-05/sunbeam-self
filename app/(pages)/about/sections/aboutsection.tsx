@@ -4,8 +4,6 @@ import heroImage from "@/public/asset/embrace.jpg";
 import vision from "@/public/asset/vision.svg";
 import mission from "@/public/asset/mission.svg";
 import values from "@/public/asset/values.svg";
-import team1 from "@/public/asset/portraitman.jpg";
-import team2 from "@/public/asset/portraitwoman.jpg";
 import { useRouter, usePathname } from "next/navigation";
 import { FaCheckCircle } from "react-icons/fa";
 import { Fredoka } from "next/font/google";
@@ -237,8 +235,7 @@ export default function AboutSection() {
           </div>
           <div className="flex-col lg:flex-row  lg:h-[400px] w-full gap-4 lg:gap-10 px-4 my-10 lg:px-28 flex ">
             <div
-              className="h-[250px] lg:h-[400px] lg:w-1/4 bg-cover bg-center group relative"
-              style={{ backgroundImage: `url(${team1.src})` }}
+              className="h-[250px] lg:h-[400px] lg:w-1/4 bg-[#F6ECE3] group relative"
             >
               <div className="flex h-full">
                 {/* Description overlay - initially hidden, shows on hover */}
@@ -251,8 +248,7 @@ export default function AboutSection() {
               </div>
             </div>
             <div
-              className="h-[250px] lg:h-[400px] lg:w-1/4 bg-cover bg-center group relative"
-              style={{ backgroundImage: `url(${team2.src})` }}
+              className="h-[250px] lg:h-[400px] lg:w-1/4 bg-[#F6ECE3] group relative"
             >
               <div className="flex h-full">
                 {/* Description overlay - initially hidden, shows on hover */}
@@ -265,8 +261,7 @@ export default function AboutSection() {
               </div>
             </div>
             <div
-              className="h-[250px] lg:h-[400px] lg:w-1/4 bg-cover bg-center group relative"
-              style={{ backgroundImage: `url(${team1.src})` }}
+              className="h-[250px] lg:h-[400px] lg:w-1/4 bg-[#F6ECE3] group relative"
             >
               <div className="flex h-full">
                 {/* Description overlay - initially hidden, shows on hover */}
@@ -279,8 +274,7 @@ export default function AboutSection() {
               </div>
             </div>
             <div
-              className="h-[250px] lg:h-[400px] lg:w-1/4 bg-cover bg-center group relative"
-              style={{ backgroundImage: `url(${team1.src})` }}
+              className="h-[250px] lg:h-[400px] lg:w-1/4 bg-[#F6ECE3] group relative"
             >
               <div className="flex h-full">
                 {/* Description overlay - initially hidden, shows on hover */}

@@ -5,7 +5,7 @@ import { FiMapPin } from "react-icons/fi";
 import { BsTelephone } from "react-icons/bs";
 import { IoMailOpenOutline } from "react-icons/io5";
 import { Fredoka } from "next/font/google";
-import image from "@/public/asset/IMG_9376.png";
+import image from "@/public/asset/contact-home-bg.webp";
 import { useRouter } from "next/navigation";
 import { useParams } from "next/navigation";
 import Link from "next/link";

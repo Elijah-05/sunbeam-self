@@ -8,17 +8,16 @@ import { MantineProvider } from "@mantine/core";
 import Autoplay from "embla-carousel-autoplay";
 import { useState } from "react";
 import { ChevronRight } from "lucide-react";
-import oneonone from "@/public/asset/one-on-one.jpg";
+import oneonone from "@/public/asset/service-one-on-one.webp";
 import Image from "next/image";
 import { Fredoka } from "next/font/google";
 import { useRouter, usePathname } from "next/navigation";
 import { motion, useInView } from "framer-motion";
 import Link from "next/link";
 import "@mantine/carousel/styles.css";
-import speechtherapy from "@/public/asset/speechtherapy.jpg";
-import occupationaltherapy from "@/public/asset/occupational therapy.jpg";
-import familytraining from "@/public/asset/familytraining.png";
-import grouptherapy from "@/public/asset/group-therapyy.jpg";
+import occupationaltherapy from "@/public/asset/service-occupational.webp";
+import familytraining from "@/public/asset/service-family.webp";
+import grouptherapy from "@/public/asset/service-group.webp";
 
 const merriweather = Fredoka({
   weight: ["400", "700"],

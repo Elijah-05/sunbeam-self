@@ -12,58 +12,16 @@ const merriweather = Fredoka({
 });
 
 const aboutImages = [
-  {
-    src: "/asset/Center1.jpeg",
-    alt: "Bright therapy room with sensory stations",
-  },
-  {
-    src: "/asset/Center2.jpeg",
-    alt: "Bright therapy room with sensory stations",
-  },
-  {
-    src: "/asset/Center3.jpeg",
-    alt: "Bright therapy room with sensory stations",
-  },
-  {
-    src: "/asset/Center4.jpeg",
-    alt: "Play-based learning area",
-  },
-  {
-    src: "/asset/Center5.jpeg",
-    alt: "Bright therapy room with sensory stations",
-  },
-  {
-    src: "/asset/Center6.jpeg",
-    alt: "Bright therapy room with sensory stations",
-  },
-  // {
-  //   src: "/asset/Center7.jpeg",
-  //   alt: "Therapist guiding a child through activities",
-  // },
-  // {
-  //   src: "/asset/Center8.jpeg",
-  //   alt: "Group session celebrating a milestone",
-  // },
-  // {
-  //   src: "/asset/center9.jpeg",
-  //   alt: "Quiet reading corner for individual sessions",
-  // },
-  {
-    src: "/asset/center10.jpeg",
-    alt: "Quiet reading corner for individual sessions",
-  },
-  {
-    src: "/asset/center11.jpeg",
-    alt: "Quiet reading corner for individual sessions",
-  },
-  {
-    src: "/asset/center12.jpeg",
-    alt: "Quiet reading corner for individual sessions",
-  },
-  {
-    src: "/asset/center13.jpeg",
-    alt: "Quiet reading corner for individual sessions",
-  },
+  { src: "/asset/center13.jpeg", alt: "Sunbeam ABA Center building entrance" },
+  { src: "/asset/service-occupational.webp", alt: "Sensory gym with climbing wall and swings" },
+  { src: "/asset/carousel-session-table.webp", alt: "Therapist working with a child at a table" },
+  { src: "/asset/center12.jpeg", alt: "Sunbeam ABA Center logo on the hallway wall" },
+  { src: "/asset/carousel-ball-pit.webp", alt: "Sensory play area with ball pit" },
+  { src: "/asset/carousel-toy-corner.webp", alt: "Therapist playing with a child in the toy corner" },
+  { src: "/asset/Center5.jpeg", alt: "Sensory swings and crash mats" },
+  { src: "/asset/carousel-play-room.webp", alt: "Play-based learning area" },
+  { src: "/asset/carousel-calm-room.webp", alt: "Calm room for regulation breaks" },
+  { src: "/asset/carousel-circle-time.webp", alt: "Group learning at circle time center" },
 ];
 
 export default function AboutImageCarousel() {
